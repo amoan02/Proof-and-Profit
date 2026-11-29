@@ -1,203 +1,129 @@
-# Proof & Profit
-## Android Application Development – Module 5
+# Module 5 – Project Progress and Version Changelog
+
 **Developer:** Amanda Moan  
 **University:** Saint Leo University  
 **Course:** COM-437 – Android App Development  
+**Application:** Proof & Profit  
 **Project Activity Submission:** 3  
-**Current Version:** 0.3.0  
+**Version:** 0.3.0  
 
 ## Project Overview
 
-Proof & Profit is an Android application designed to help home bakers and small bakery owners manage customer orders, ingredient expenses, baking schedules, and profits in one convenient location.
+Proof & Profit is an Android application designed to help home bakers and small bakery owners manage customer orders, ingredient expenses, baking schedules, and profits.
 
-As a small bakery owner, I understand the challenges of managing customer orders while tracking expenses and maintaining profitability. The purpose of this application is to simplify daily business operations through an organized, accessible, and user-friendly platform.
+As a small bakery owner, I understand the challenges of balancing production schedules, customer requests, and business expenses. My goal is to create an application that simplifies these responsibilities while providing an organized and accessible user experience.
 
-## Project Objectives
+## Updated Project Outline
 
+### 1. Business Objectives
+- Improve daily bakery operations.
 - Simplify customer order management.
 - Track ingredient and production expenses.
-- Calculate estimated revenue and profits.
-- Organize baking schedules and customer pickup dates.
-- Provide a user-friendly dashboard.
-- Reduce the need for handwritten records and multiple spreadsheets.
+- Calculate estimated business profits.
+- Organize baking schedules and customer pickups.
 
-## Target Audience
+### 2. Application Design
+- User-friendly dashboard.
+- Consistent navigation between screens.
+- Clear and readable interface.
+- Organized order and expense information.
+- Accessible design for users with different levels of technical experience.
 
-The intended users of Proof & Profit include:
+### 3. Application Architecture
 
-- Home bakers
-- Cottage bakery owners
-- Small bakery businesses
-- Independent food entrepreneurs
+The proposed application architecture separates the user interface from data management and business calculations. This approach will make the application easier to maintain, test, and expand.
 
-## Application Features
+Android Developers (n.d.-a) explains that separating application responsibilities supports reliability and maintainability.
 
-The following features represent the planned functionality of the application:
+### 4. Database Development
 
-### Dashboard
-- Display upcoming customer orders.
-- Provide an overview of revenue and expenses.
-- Display estimated profits.
-- Highlight upcoming baking and pickup dates.
+The proposed database will include:
 
-### Order Management
-- Add new customer orders.
-- Record customer contact information.
-- Track product quantities and prices.
-- Update order status.
-- Organize customer pickup dates.
+- Customer information.
+- Customer orders.
+- Product names and prices.
+- Ingredient and packaging expenses.
+- Baking and pickup schedules.
 
-### Expense Tracking
-- Record ingredient costs.
-- Track packaging expenses.
-- Calculate estimated production costs.
+Room is being considered for local data storage because it provides structured database management within Android applications (Android Developers, n.d.-b).
 
-### Profit Calculator
-- Calculate total sales revenue.
-- Subtract recorded business expenses.
-- Display estimated profits.
+### 5. Business Calculations
 
-### Baking Schedule
-- Organize upcoming orders.
-- Track production deadlines.
-- Plan customer pickups.
+The application will calculate estimated profit using the following formula:
 
-## Module 5 Project Progress
+**Estimated Profit = Total Revenue - Recorded Expenses**
 
-During this module, my focus has been on refining the project outline and developing a more organized approach to application architecture, database requirements, and business functionality.
+For example, if a bakery earns $200 in sales and records $75 in expenses, the estimated profit would be $125.
 
-The updated project plan identifies the information necessary to manage customer orders, ingredient expenses, and profit calculations. These improvements will help establish a foundation for implementing the application's core features.
+## Changes Made During Module 5
 
-A well-organized application architecture can improve reliability, maintainability, and scalability by separating the user interface from application data and business logic (Android Developers, n.d.-a).
+During this module, my focus was expanding the original project outline and establishing a more detailed development plan.
 
-## Application Architecture
+The current documentation updates include:
 
-Proof & Profit is planned around two primary application layers:
+- Expanded application feature descriptions.
+- Refined application architecture.
+- Identified proposed database tables and data fields.
+- Established revenue and expense calculation requirements.
+- Developed a functional testing plan.
+- Added a version changelog.
+- Updated project documentation to prepare for future development.
 
-### User Interface Layer
-Responsible for displaying information, managing navigation, and receiving user input.
-
-### Data Layer
-Responsible for managing customer orders, ingredient expenses, and other business records.
-
-Separating these responsibilities will make the application easier to maintain, test, and update as additional features are introduced.
-
-## Database Planning
-
-The proposed database will organize information into the following categories:
-
-| Category | Data Fields |
-|---|---|
-| Customers | Customer ID, name, phone number |
-| Orders | Order ID, product, quantity, price, pickup date |
-| Expenses | Expense ID, ingredient, quantity, cost |
-| Products | Product ID, product name, selling price |
-| Schedule | Order ID, baking date, pickup date |
-
-Room is being considered for local database management because it provides an abstraction layer over SQLite and supports structured data storage within Android applications (Android Developers, n.d.-b).
+These changes provide a clearer direction for implementing the application and evaluating its functionality before the final submission.
 
 ## Version Changelog
 
-### Version 0.1.0 – Previous Development
-- Established the business concept.
-- Identified the target audience.
-- Created the initial project outline.
-- Identified the primary application features.
+| Version | Status | Description |
+|---|---|---|
+| 0.1.0 | Previous | Established the business concept, target audience, and initial project outline. |
+| 0.2.0 | Previous | Developed the initial wireframe, dashboard layout, and navigation plan. |
+| 0.3.0 | Current | Expanded documentation, architecture planning, database requirements, and testing plans. |
+| 0.4.0 | Future | Implement order management, expense tracking, and local database functionality. |
+| 0.5.0 | Future | Test application functionality, improve usability, and resolve programming errors. |
+| 1.0.0 | Final | Complete application development and prepare for Module 8 submission. |
 
-### Version 0.2.0 – Previous Development
-- Developed the initial application wireframe.
-- Established the dashboard layout.
-- Planned navigation between application screens.
-- Identified order management and financial tracking requirements.
+## Application Testing Plan
 
-### Version 0.3.0 – Current Module 5 Update
-- Expanded the project outline.
-- Updated project documentation.
-- Refined application architecture requirements.
-- Identified proposed database tables and fields.
-- Established profit calculation requirements.
-- Developed a functional testing plan.
-- Added a version changelog to track development.
+| Feature | Expected Outcome |
+|---|---|
+| Customer order entry | Order information is recorded accurately. |
+| Expense tracking | Ingredient and packaging expenses are recorded correctly. |
+| Profit calculation | Revenue minus expenses produces the correct result. |
+| Navigation | Users can move between application screens. |
+| Input validation | Missing or incorrect information produces an appropriate message. |
+| Data storage | Saved information remains available after restarting the application. |
 
-### Version 0.4.0 – Future Development
+## Future Development
+
+### Module 6
+- Develop core application functionality.
 - Implement customer order entry.
-- Develop local database functionality.
-- Implement expense tracking.
-- Develop automated profit calculations.
-- Test navigation and user input.
-- Identify and correct programming errors.
+- Explore customer communication and pickup reminders.
 
-### Version 1.0.0 – Final Release
-- Complete core application functionality.
-- Conduct final application testing.
-- Resolve identified errors.
-- Update GitHub documentation.
-- Prepare the final program for Module 8 submission.
+### Module 7
+- Continue database implementation.
+- Test application functionality.
+- Resolve identified programming errors.
+- Push updated application code to GitHub.
+- Update the README and project documentation.
 
-## Testing Plan
-
-The following tests are planned to evaluate application functionality:
-
-| Test | Expected Result |
-|---|---|
-| Add customer order | Order information is saved correctly |
-| Enter ingredient expense | Expense is recorded accurately |
-| Calculate profit | Revenue minus expenses is calculated correctly |
-| Navigate between screens | Selected screens open correctly |
-| Submit incomplete information | Appropriate validation message appears |
-| Restart application | Previously saved information remains available |
-
-For example, if a bakery generates $200 in sales and records $75 in expenses, the application should display an estimated profit of $125.
-
-## Development Timeline
-
-| Module | Development Focus |
-|---|---|
-| Module 1 | Business concept and project outline |
-| Module 2 | Application planning and code structure |
-| Module 3 | Android development environment |
-| Module 4 | Application design and navigation |
-| Module 5 | Architecture, database planning, and documentation |
-| Module 6 | Core functionality and communication features |
-| Module 7 | Testing, code updates, and GitHub submission |
-| Module 8 | Final application submission |
-
-## Development Tools
-
-- Android Studio
-- Android SDK
-- Java
-- XML
-- SQLite / Room (planned)
-- Git
-- GitHub
-
-## Future Improvements
-
-Future versions of Proof & Profit may include:
-
-- Customer pickup reminders.
-- Automated ingredient inventory tracking.
-- Recipe cost calculations.
-- Monthly sales reports.
-- Exportable financial summaries.
-- Optional cloud backup.
-
-These features may provide additional value as the application develops beyond its initial release.
+### Module 8
+- Complete final application testing.
+- Review application usability.
+- Finalize project documentation.
+- Submit the completed Android application.
 
 ## Conclusion
 
-The development of Proof & Profit has helped me understand how application design, architecture, and database management work together to support business operations.
+The development of Proof & Profit continues to demonstrate how technology can address everyday business challenges. This module has helped me better understand the importance of application architecture, organized data management, and maintaining documentation throughout the development process.
 
-As a small bakery owner, I believe this application could provide a practical solution to many of the challenges associated with managing a growing business. My focus moving forward will be implementing the core features, testing application functionality, and preparing the final program for Module 8.
+Moving forward, my goal is to implement the planned features and develop a reliable application that supports the daily responsibilities of small bakery owners.
 
-## Project Links
+## Project Repository
 
-**GitHub Repository:**  
-https://github.com/amoan02/Proof-and-Profit
+[Proof & Profit GitHub Repository](https://github.com/amoan02/Proof-and-Profit)
 
-**Project Wiki:**  
-https://github.com/amoan02/Proof-and-Profit/wiki
+[Project README](https://github.com/amoan02/Proof-and-Profit#readme)
 
 ## References
 
